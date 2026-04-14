@@ -1,0 +1,209 @@
+═══════════════════════════════════════════════════════════════
+  📋 COMPLETE FILE LIST - COPY THESE TO CURSOR
+═══════════════════════════════════════════════════════════════
+
+INSTRUCTIONS:
+1. Create a new folder called "scotland-yoga-day"
+2. Copy ALL files listed below maintaining the folder structure
+3. Open the folder in Cursor
+4. Run: pnpm install
+5. Run: pnpm dev
+
+───────────────────────────────────────────────────────────────
+  ROOT FILES (Copy to root folder)
+───────────────────────────────────────────────────────────────
+
+✅ package.json
+✅ pnpm-lock.yaml
+✅ vite.config.ts
+✅ postcss.config.mjs
+✅ vercel.json
+✅ index.html
+✅ .gitignore
+✅ .npmrc
+✅ pnpm-workspace.yaml
+
+📚 OPTIONAL DOCUMENTATION:
+✅ README.md
+✅ DEPLOYMENT.md
+✅ QUICK_DEPLOY.md
+✅ VERCEL_SETUP.txt
+✅ PRE_DEPLOYMENT_CHECKLIST.md
+✅ PROJECT_STRUCTURE.md
+✅ EXPORT_GUIDE.md
+✅ FILES_TO_COPY.txt (this file)
+
+───────────────────────────────────────────────────────────────
+  src/ FOLDER FILES
+───────────────────────────────────────────────────────────────
+
+✅ src/main.tsx
+
+📂 src/app/
+✅ src/app/App.tsx (⭐ MAIN FILE - All content here)
+
+📂 src/app/components/figma/
+✅ src/app/components/figma/ImageWithFallback.tsx
+
+📂 src/styles/
+✅ src/styles/index.css
+✅ src/styles/theme.css (⭐ THEME COLORS)
+✅ src/styles/fonts.css
+✅ src/styles/tailwind.css
+
+📂 src/imports/
+✅ src/imports/image-0.png (⭐ YOUR LOGO)
+✅ src/imports/Scotland_Yoga_Day_Website.pdf (optional reference)
+
+───────────────────────────────────────────────────────────────
+  FOLDER STRUCTURE TO CREATE
+───────────────────────────────────────────────────────────────
+
+scotland-yoga-day/
+├── package.json
+├── pnpm-lock.yaml
+├── vite.config.ts
+├── postcss.config.mjs
+├── vercel.json
+├── index.html
+├── .gitignore
+├── .npmrc
+├── pnpm-workspace.yaml
+├── README.md
+├── DEPLOYMENT.md
+├── QUICK_DEPLOY.md
+├── VERCEL_SETUP.txt
+├── PRE_DEPLOYMENT_CHECKLIST.md
+├── PROJECT_STRUCTURE.md
+├── EXPORT_GUIDE.md
+├── FILES_TO_COPY.txt
+└── src/
+    ├── main.tsx
+    ├── app/
+    │   ├── App.tsx
+    │   └── components/
+    │       └── figma/
+    │           └── ImageWithFallback.tsx
+    ├── styles/
+    │   ├── index.css
+    │   ├── theme.css
+    │   ├── fonts.css
+    │   └── tailwind.css
+    └── imports/
+        ├── image-0.png
+        └── Scotland_Yoga_Day_Website.pdf
+
+───────────────────────────────────────────────────────────────
+  IMPORTANT NOTES
+───────────────────────────────────────────────────────────────
+
+⚠️  DO NOT COPY:
+    - node_modules/ (auto-installed)
+    - dist/ (auto-generated)
+    - __figma__entrypoint__.ts (Figma-specific)
+    - default_shadcn_theme.css (not used)
+    - src/app/components/ui/ (optional, 45 files)
+
+⭐ CRITICAL FIX NEEDED:
+   After copying to Cursor, you MUST update the logo import path
+   in src/app/App.tsx:
+
+   CHANGE FROM (line 5):
+   import logoImage from 'figma:asset/520a70bc5e1c832169b3d9059fc77dd626b83e1d.png';
+
+   CHANGE TO:
+   import logoImage from '../imports/image-0.png';
+
+   This is because 'figma:asset' only works in Figma Make environment.
+
+───────────────────────────────────────────────────────────────
+  AFTER COPYING
+───────────────────────────────────────────────────────────────
+
+1. Open terminal in your new folder
+2. Install dependencies:
+   pnpm install
+   (or: npm install)
+
+3. Fix logo import in src/app/App.tsx (see note above)
+
+4. Start dev server:
+   pnpm dev
+   (or: npm run dev)
+
+5. Open browser: http://localhost:5173
+
+6. Verify:
+   ✅ Logo appears (if not, check import path)
+   ✅ Theme switcher works
+   ✅ Both themes display correctly
+   ✅ Animations work smoothly
+   ✅ All sections visible
+
+───────────────────────────────────────────────────────────────
+  QUICK MODIFICATION GUIDE
+───────────────────────────────────────────────────────────────
+
+CHANGE TEXT:
+  File: src/app/App.tsx
+  Search for text and edit directly
+
+CHANGE COLORS:
+  File: src/styles/theme.css
+  Lines 38-47: Traditional theme
+  Lines 50-59: Modern theme
+
+CHANGE ANIMATIONS:
+  File: src/app/App.tsx
+  Search for: "transition={{" and modify duration/delay
+
+REPLACE LOGO:
+  Replace: src/imports/image-0.png
+  Keep same filename or update import in App.tsx
+
+ADD SECTION:
+  File: src/app/App.tsx
+  Copy existing <section> block and modify
+
+───────────────────────────────────────────────────────────────
+  FILE COUNT SUMMARY
+───────────────────────────────────────────────────────────────
+
+Root Config Files: 9
+Documentation Files: 8 (optional)
+Source Code Files: 3
+Style Files: 4
+Asset Files: 2
+
+TOTAL ESSENTIAL: 18 files
+TOTAL WITH DOCS: 26 files
+
+───────────────────────────────────────────────────────────────
+  EXPORT CHECKLIST
+───────────────────────────────────────────────────────────────
+
+□ Created "scotland-yoga-day" folder
+□ Copied all root config files (9 files)
+□ Created src/ folder structure
+□ Copied src/main.tsx
+□ Copied src/app/App.tsx
+□ Copied src/app/components/figma/ImageWithFallback.tsx
+□ Copied all 4 files from src/styles/
+□ Copied logo (src/imports/image-0.png)
+□ Opened folder in Cursor
+□ Fixed logo import path in App.tsx
+□ Ran: pnpm install
+□ Ran: pnpm dev
+□ Verified website loads at localhost:5173
+□ Verified logo displays
+□ Verified theme switcher works
+□ Verified animations work
+
+═══════════════════════════════════════════════════════════════
+  READY! You can now edit in Cursor 🚀
+═══════════════════════════════════════════════════════════════
+
+For detailed help, see:
+- EXPORT_GUIDE.md (step-by-step setup)
+- PROJECT_STRUCTURE.md (full file mapping)
+- README.md (project overview)

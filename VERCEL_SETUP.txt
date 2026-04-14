@@ -1,0 +1,156 @@
+═══════════════════════════════════════════════════════════════
+  SCOTLAND YOGA DAY 2026 - VERCEL DEPLOYMENT GUIDE
+═══════════════════════════════════════════════════════════════
+
+📦 PROJECT READY FOR DEPLOYMENT!
+
+All necessary files have been created:
+  ✅ index.html          - HTML entry point
+  ✅ src/main.tsx        - React entry point  
+  ✅ vercel.json         - Vercel configuration
+  ✅ .gitignore          - Git ignore rules
+  ✅ package.json        - Updated with dev/build scripts
+
+───────────────────────────────────────────────────────────────
+  METHOD 1: VERCEL CLI (RECOMMENDED - 5 MINUTES)
+───────────────────────────────────────────────────────────────
+
+1. Install Vercel CLI globally:
+   
+   npm install -g vercel
+
+2. Navigate to project directory:
+   
+   cd /workspaces/default/code
+
+3. Login to Vercel:
+   
+   vercel login
+
+4. Deploy to production:
+   
+   vercel --prod
+
+5. Follow the prompts:
+   - Project name: scotland-yoga-day (or your choice)
+   - Directory: ./ (just press Enter)
+   - Override settings: N (press Enter)
+
+6. Done! You'll receive a live URL like:
+   https://scotland-yoga-day.vercel.app
+
+───────────────────────────────────────────────────────────────
+  METHOD 2: GITHUB + VERCEL DASHBOARD
+───────────────────────────────────────────────────────────────
+
+1. Initialize Git and push to GitHub:
+   
+   cd /workspaces/default/code
+   git init
+   git add .
+   git commit -m "Initial commit: Scotland Yoga Day website"
+   
+   # Create repo on GitHub first, then:
+   git remote add origin https://github.com/YOUR_USERNAME/scotland-yoga-day.git
+   git branch -M main
+   git push -u origin main
+
+2. Go to vercel.com and click "Add New Project"
+
+3. Import your GitHub repository
+
+4. Configure (auto-detected):
+   Framework: Vite
+   Build Command: pnpm build
+   Output Directory: dist
+   Install Command: pnpm install
+
+5. Click "Deploy"
+
+6. Wait 1-2 minutes for deployment
+
+───────────────────────────────────────────────────────────────
+  TEST LOCALLY FIRST (OPTIONAL)
+───────────────────────────────────────────────────────────────
+
+Before deploying, you can test locally:
+
+   cd /workspaces/default/code
+   pnpm install
+   pnpm dev
+
+Then open: http://localhost:5173
+
+───────────────────────────────────────────────────────────────
+  FEATURES INCLUDED
+───────────────────────────────────────────────────────────────
+
+✨ Two Theme Variations:
+   • Traditional Elegance (Purple, Slate, Seafoam)
+   • Modern Vitality (Amber, Coral, Turquoise)
+
+✨ Interactive Elements:
+   • Theme switcher button (top-right)
+   • Smooth scroll animations
+   • Hover effects
+   • Motion transitions
+
+✨ Sections Included:
+   • Hero with full-bleed image
+   • Elevating Scotland
+   • Three Pillars
+   • Corporate Wellness / Sponsorship
+   • Event Highlights
+   • Footer with email capture
+
+✨ Technical Stack:
+   • React 18.3.1
+   • Vite 6.3.5
+   • Tailwind CSS 4.1.12
+   • Framer Motion (motion package)
+   • Lucide Icons
+   • TypeScript
+
+───────────────────────────────────────────────────────────────
+  AFTER DEPLOYMENT
+───────────────────────────────────────────────────────────────
+
+✅ Your site will be live at: https://[your-project-name].vercel.app
+✅ Automatic HTTPS included
+✅ Global CDN for fast loading
+✅ Automatic deployments on git push (if using GitHub method)
+
+Optional: Add custom domain
+  1. Go to Vercel project dashboard
+  2. Settings → Domains
+  3. Add your domain
+  4. Follow DNS instructions
+
+───────────────────────────────────────────────────────────────
+  TROUBLESHOOTING
+───────────────────────────────────────────────────────────────
+
+❌ Build fails:
+   → Check Vercel build logs
+   → Ensure all dependencies are in package.json
+   → Verify pnpm-lock.yaml is committed
+
+❌ Theme not switching:
+   → Clear browser cache
+   → Check browser console for errors
+
+❌ Images not loading:
+   → Images use Unsplash URLs (external)
+   → Check network tab in browser DevTools
+
+───────────────────────────────────────────────────────────────
+  SUPPORT & DOCUMENTATION
+───────────────────────────────────────────────────────────────
+
+📚 Read DEPLOYMENT.md for detailed instructions
+📚 Read QUICK_DEPLOY.md for quick reference
+📚 Vercel Docs: https://vercel.com/docs
+
+═══════════════════════════════════════════════════════════════
+  ESTIMATED TIME: 5-10 MINUTES | COST: FREE (Vercel Hobby Tier)
+═══════════════════════════════════════════════════════════════
